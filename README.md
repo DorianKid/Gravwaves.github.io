@@ -1,6 +1,6 @@
 # Gavitational Waves Web Site
 
-> Sitio web del **Grupo de Gravitación y Análisis de Datos en Ondas Gravitacionales** 
+> Sitio web del **Grupo de Gravitación y Análisis de Datos en Ondas Gravitacionales** y mas
 
 **Demo:** https://doriankid.github.io/Gravwaves.github.io/  
 **Repositorio:** https://github.com/DorianKid/Gravwaves.github.io
