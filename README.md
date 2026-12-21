@@ -1,4 +1,4 @@
-# Gavitational Waves Web Site
+# Gravitational Waves Web Site
 
 > Sitio web del **Grupo de Gravitación y Análisis de Datos en Ondas Gravitacionales** 
 
